@@ -14,6 +14,11 @@
 samtools index outfile.bam`
 
 #binned with metabat super quick and I don't like it ; p
+###NEED TO LOOK MORE!
+
+#taxonomy with Kraken
+#installed quick and successful!
+
 
 #tried to use CAT / BAT but disk limit did not allow to download the database...
 
